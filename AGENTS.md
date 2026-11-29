@@ -24,7 +24,7 @@ https://github.com/ScottChiuNYC/agentic-repo-template/blob/main/docs/ecosystem-a
 
 ## Coding policy
 
-- The generated Project Skeleton Contract is authoritative for C++ Google-style and Python PEP 8 conventions, including documented compatibility exceptions.
+- The generated Project Skeleton Contract is authoritative for Google C++ coding style, C++ Core Guidelines for design and implementation, and Python PEP 8 conventions, including documented compatibility exceptions.
 - Generate and edit code in the project's established style. Do not add mandatory auto-formatters, formatting-only CI gates, or mass-reformat existing code.
 - Review changed code for style manually, keeping unrelated diffs out of infrastructure migrations.
 
